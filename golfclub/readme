@@ -1,0 +1,27 @@
+# Golf Club Tournament & Membership API
+
+### Members
+- `GET /members` — List all members
+- `GET /members/{id}` — Get member by ID
+- `GET /members/search?name=abc` — Search members by name
+- `POST /members` — Add member
+- `PUT /members/{id}` — Update member
+- `DELETE /members/{id}` — Delete member
+
+### Tournaments
+- `GET /tournaments` — List all tournaments
+- `GET /tournaments/{id}` — Get tournament by ID
+- `GET /tournaments/search?location=abc` — Search tournaments by location
+- `POST /tournaments` — Add tournament
+- `PUT /tournaments/{id}` — Update tournament
+- `DELETE /tournaments/{id}` — Delete tournament
+
+### Link Member to Tournament
+- `POST /tournaments/{tournamentId}/members/{memberId}` — Add member to tournament
+
+---
+
+## Run with Docker
+
+```bash
+docker compose up --build
